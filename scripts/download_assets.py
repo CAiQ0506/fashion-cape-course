@@ -1,6 +1,6 @@
-"""Download official benchmark, model assets and recent open-access papers."""
+"""Download checksum-verified model weights and optional benchmark assets."""
 from pathlib import Path
-import concurrent.futures,json,requests,time,zipfile,hashlib
+import argparse,concurrent.futures,json,requests,time,zipfile,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 ASSETS={
  'data/benchmark/instances_attributes_val2020.json':'https://s3.amazonaws.com/ifashionist-dataset/annotations/instances_attributes_val2020.json',
@@ -10,11 +10,6 @@ ASSETS={
  'models/segformer/model.safetensors':'https://huggingface.co/mattmdjaga/segformer_b2_clothes/resolve/main/model.safetensors',
  'models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth':'https://download.pytorch.org/models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth',
  'models/deeplabv3_resnet50_coco-cd0a2569.pth':'https://download.pytorch.org/models/deeplabv3_resnet50_coco-cd0a2569.pth',
- 'literature/GarmentSegAgent_2026.pdf':'https://arxiv.org/pdf/2610.36506',
- 'literature/CtrlVTON_2026.pdf':'https://arxiv.org/pdf/2607.09362',
- 'literature/dinov3seg_2026.pdf':'https://arxiv.org/pdf/2603.19531',
- 'literature/SAM3_2026.pdf':'https://arxiv.org/pdf/2511.16719',
- 'literature/Spectrum_2026.pdf':'https://arxiv.org/pdf/2508.06032',
 }
 HASH_FILE=ROOT/'configs/assets_sha256.json'
 EXPECTED=json.loads(HASH_FILE.read_text(encoding='utf-8')) if HASH_FILE.exists() else {}
@@ -44,9 +39,13 @@ def fetch(item):
     except Exception as e:raise RuntimeError(f'Download failed for {rel}: {e}') from e
 
 def main():
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:list(pool.map(fetch,ASSETS.items()))
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--parser-only',action='store_true',help='Download only SegFormer assets needed by the web app')
+    args=parser.parse_args()
+    assets={path:url for path,url in ASSETS.items() if not args.parser_only or path.startswith('models/segformer/')}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:list(pool.map(fetch,assets.items()))
     z=ROOT/'data/benchmark/val_test2020.zip'
-    if z.exists():
+    if not args.parser_only and z.exists():
         with zipfile.ZipFile(z) as archive:
             for info in archive.infolist():
                 dest=(z.parent/info.filename).resolve()

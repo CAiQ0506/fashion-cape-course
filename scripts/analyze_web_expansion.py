@@ -13,7 +13,9 @@ METHODS = ('segformer', 'multiview', 'cape', 'cape_prior')
 def main():
     rows = [json.loads(line) for line in (ROOT/'results/web_predictions.jsonl').read_text(encoding='utf-8').splitlines()]
     manifest = [json.loads(line) for line in (ROOT/'data/manifests/web_images.jsonl').read_text(encoding='utf-8').splitlines()]
-    cohorts = json.loads((ROOT/'data/manifests/web_cohorts.json').read_text(encoding='utf-8'))
+    cohort_file=ROOT/'data/manifests/web_cohorts.json'
+    cohorts=(json.loads(cohort_file.read_text(encoding='utf-8')) if cohort_file.is_file()
+             else {'all':[r['sha256'] for r in manifest]})
     if {r['sha256'] for r in rows} != {r['sha256'] for r in manifest} or len(rows) != len(manifest):
         raise ValueError('Predictions must cover the full source manifest exactly once')
     df = pd.DataFrame(rows)

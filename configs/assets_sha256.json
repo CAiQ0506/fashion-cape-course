@@ -40,35 +40,5 @@
     "sha256": "cd0a25694c4a0f7106b38f4938bf90a874f2f241cc410b8f63c7024399538f06",
     "bytes": 168312152,
     "recorded_date": "2026-11-08"
-  },
-  "literature/GarmentSegAgent_2026.pdf": {
-    "source_url": "https://arxiv.org/pdf/2610.36506",
-    "sha256": "392235fabaab460f5c719f5030e3603edbfa1e8a8c0cac5527c3acad58fb95e1",
-    "bytes": 13967838,
-    "recorded_date": "2026-11-08"
-  },
-  "literature/CtrlVTON_2026.pdf": {
-    "source_url": "https://arxiv.org/pdf/2607.09362",
-    "sha256": "4a81674b5327c532b15a13ab9fc4f97fc494a25f52774be205d3122931d7144b",
-    "bytes": 23322177,
-    "recorded_date": "2026-11-08"
-  },
-  "literature/dinov3seg_2026.pdf": {
-    "source_url": "https://arxiv.org/pdf/2603.19531",
-    "sha256": "8ab08a18886e27042e3d1db029dbafb986e928e9bb6f4a8fe335cb82b6437e56",
-    "bytes": 17620253,
-    "recorded_date": "2026-11-08"
-  },
-  "literature/SAM3_2026.pdf": {
-    "source_url": "https://arxiv.org/pdf/2511.16719",
-    "sha256": "19e8a44e7fc33bc6cf237f6b4ac3948a79b33f7ffc62d09012fcac6fc9fb016f",
-    "bytes": 35521939,
-    "recorded_date": "2026-11-08"
-  },
-  "literature/Spectrum_2026.pdf": {
-    "source_url": "https://arxiv.org/pdf/2508.06032",
-    "sha256": "c2794237c4776f1cd58ed3c9bfefe028b67aed76d50aa2dc71c4f2c5961aebfa",
-    "bytes": 43032242,
-    "recorded_date": "2026-11-08"
   }
 }
