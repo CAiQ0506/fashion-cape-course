@@ -1,0 +1,12 @@
+{
+  "python": "3.11.18 (main, Oct 26 2026, 14:08:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "torch": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "model": "mattmdjaga/segformer_b2_clothes",
+  "precision": "CUDA autocast float16; probability aggregation float32",
+  "total_model_parameters": 27360466,
+  "seed": 20261108,
+  "peak_gpu_allocated_mb": 682.4912109375
+}

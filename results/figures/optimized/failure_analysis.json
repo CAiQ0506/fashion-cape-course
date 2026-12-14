@@ -1,0 +1,19 @@
+{
+  "sources": [
+    "results/tables/occupancy_analysis.csv",
+    "results/tables/cape_row_normalized_confusion.csv"
+  ],
+  "description": "Exploratory garment-area strata and complete row-normalized CAPE semantic confusion.",
+  "transformations": [
+    "Occupancy from valid GT pixels; descriptive strata not used for tuning; all confusion cells retained"
+  ],
+  "scipilot_layout_audit": [],
+  "horizontal_crop": {
+    "removed_left_px": 28,
+    "removed_right_px": 26,
+    "width_px": 3893,
+    "height_px": 2054
+  },
+  "typeset_text_color": "#000000",
+  "typeset_font": "SimSun"
+}

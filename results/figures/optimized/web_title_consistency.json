@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "results/tables/web_weak_label_summary.csv"
+  ],
+  "description": "Weak-title consistency overall and by source; the conditioned method is explicitly distinguished.",
+  "transformations": [],
+  "scipilot_layout_audit": [],
+  "horizontal_crop": {
+    "removed_left_px": 28,
+    "removed_right_px": 28,
+    "width_px": 3858,
+    "height_px": 1503
+  },
+  "typeset_text_color": "#000000",
+  "typeset_font": "SimSun"
+}

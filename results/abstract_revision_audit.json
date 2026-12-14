@@ -1,0 +1,60 @@
+{
+  "abstract_structure": [
+    "背景与重要性",
+    "关键问题与现有研究局限",
+    "语义解析方案及原理",
+    "多视图融合与门控传播原理",
+    "商品标题条件原理",
+    "数据集与实验结果"
+  ],
+  "passed": true,
+  "body_text_and_experiment_values_unchanged": true,
+  "abstract_matches_body_typography": true,
+  "abstract_only_first_page": true,
+  "introduction_starts_page": 2,
+  "abstract_paragraphs": 6,
+  "abstract_chinese_characters": 1515,
+  "source_papers_rechecked": "2026-12-11",
+  "paper_sources": [
+    "https://arxiv.org/html/2610.36506v1",
+    "https://arxiv.org/html/2607.09362v1",
+    "https://arxiv.org/html/2511.16719v2",
+    "https://arxiv.org/html/2603.19531v1",
+    "https://arxiv.org/html/2508.06032v2"
+  ],
+  "documents": {
+    "pdf": {
+      "pages": 21,
+      "abstract_lines": [
+        5,
+        9,
+        5,
+        9,
+        5,
+        9
+      ],
+      "abstract_font_pt": 10.5,
+      "body_font_pt": 10.5,
+      "body_pages_text_and_layout_verified": 20,
+      "body_pages_pixel_identical": 20,
+      "largest_word_bbox_shift_pt": 0.0
+    },
+    "word": {
+      "pages": 24,
+      "abstract_lines": [
+        5,
+        9,
+        5,
+        9,
+        5,
+        9
+      ],
+      "abstract_font_pt": 10.5,
+      "body_font_pt": 10.5,
+      "body_pages_text_and_layout_verified": 23,
+      "body_pages_pixel_identical": 10,
+      "largest_word_bbox_shift_pt": 0.0604
+    }
+  },
+  "backup": "D:\\人工智能算法\\历史备份\\摘要逻辑重写前_20261211"
+}

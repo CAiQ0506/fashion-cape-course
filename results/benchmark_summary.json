@@ -1,0 +1,90 @@
+{
+  "summary": [
+    {
+      "method": "segformer",
+      "n_images": 1000,
+      "mean_fg_iou": 0.8987529600140668,
+      "fg_iou_ci_low": 0.8921193625919367,
+      "fg_iou_ci_high": 0.9051123193809688,
+      "mean_dice": 0.9424437034446752,
+      "mean_boundary_f1": 0.8083934997697684,
+      "mean_inference_ms": 50.19755229999282,
+      "median_inference_ms": 48.55285000121512,
+      "macro_garment_iou": 0.5747759273508333
+    },
+    {
+      "method": "multiview",
+      "n_images": 1000,
+      "mean_fg_iou": 0.8975967027549852,
+      "fg_iou_ci_low": 0.8909064682572237,
+      "fg_iou_ci_high": 0.9038762485986018,
+      "mean_dice": 0.941790026880255,
+      "mean_boundary_f1": 0.8011816317797427,
+      "mean_inference_ms": 142.4080813000437,
+      "median_inference_ms": 137.80340000084834,
+      "macro_garment_iou": 0.5784256677025605
+    },
+    {
+      "method": "cape",
+      "n_images": 1000,
+      "mean_fg_iou": 0.8997365642003988,
+      "fg_iou_ci_low": 0.893050671077061,
+      "fg_iou_ci_high": 0.9059912563909726,
+      "mean_dice": 0.9429942420739225,
+      "mean_boundary_f1": 0.8003803364876876,
+      "mean_inference_ms": 400.97681159997234,
+      "median_inference_ms": 386.01815000038187,
+      "macro_garment_iou": 0.5799615645226177
+    },
+    {
+      "method": "course",
+      "n_images": 1000,
+      "mean_fg_iou": 0.5213726113547754,
+      "fg_iou_ci_low": 0.5098250382473909,
+      "fg_iou_ci_high": 0.5323069465818195,
+      "mean_dice": 0.6653480079953675,
+      "mean_boundary_f1": 0.33888024813992784,
+      "mean_inference_ms": 122.38419769996835,
+      "median_inference_ms": 120.492900001409,
+      "macro_garment_iou": null
+    }
+  ],
+  "paired": [
+    {
+      "comparison": "cape - segformer",
+      "n_pairs": 1000,
+      "mean_difference": 0.0009836041863319491,
+      "ci_low": -5.969773138956659e-05,
+      "ci_high": 0.002083532694373077,
+      "images_improved": 645,
+      "images_worsened": 352,
+      "images_unchanged": 3
+    },
+    {
+      "comparison": "cape - multiview",
+      "n_pairs": 1000,
+      "mean_difference": 0.0021398614454137053,
+      "ci_low": 0.0020006544956812254,
+      "ci_high": 0.0022773056617268537,
+      "images_improved": 929,
+      "images_worsened": 68,
+      "images_unchanged": 3
+    },
+    {
+      "comparison": "segformer - course",
+      "n_pairs": 1000,
+      "mean_difference": 0.3773803486592915,
+      "ci_low": 0.36721040495397683,
+      "ci_high": 0.3873856410817127,
+      "images_improved": 992,
+      "images_worsened": 5,
+      "images_unchanged": 3
+    }
+  ],
+  "selected_parameters": {
+    "strength": 0.9,
+    "sigma": 0.1,
+    "threshold": 0.85,
+    "iterations": 2
+  }
+}

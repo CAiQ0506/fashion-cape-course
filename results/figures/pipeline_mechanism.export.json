@@ -1,0 +1,24 @@
+{
+  "generator": "Codex built-in GPT Image",
+  "figure_type": "raster schematic",
+  "source": "assets/diagrams/pipeline_mechanism.png",
+  "source_sha256": "92475dd565f0374fdc526e1ee687eedd49719e027464d55e1f52ebef67b2451d",
+  "prompt_record": "assets/diagrams/绘制提示词.md",
+  "native_pixels": [
+    1774,
+    887
+  ],
+  "crop_box_xyxy": [
+    12,
+    0,
+    1763,
+    887
+  ],
+  "physical_size_mm": [
+    180.62739571589628,
+    91.5
+  ],
+  "effective_ppi_at_export_width": 246.22732240437156,
+  "review": "Checked each connector endpoint and label against the implementation and experiment protocol.",
+  "formats": "PNG and RGB TIFF retain the cropped native pixels. PDF and SVG embed the same raster."
+}

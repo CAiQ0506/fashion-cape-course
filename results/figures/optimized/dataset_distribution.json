@@ -1,0 +1,22 @@
+{
+  "sources": [
+    "data/manifests/web_images.jsonl",
+    "data/manifests/benchmark_split.json",
+    "results/tables/image_descriptors.csv"
+  ],
+  "description": "Website title categories and the diversity of human-annotated garment classes in the held-out split.",
+  "transformations": [
+    "A: website categories sorted by total",
+    "B: one observation per held-out image; background and ignored pixels excluded; zero-class images retained",
+    "B: visual analysis adapted from Jia et al. (2020), Figure 3(c), https://arxiv.org/abs/2004.12276"
+  ],
+  "scipilot_layout_audit": [],
+  "horizontal_crop": {
+    "removed_left_px": 29,
+    "removed_right_px": 23,
+    "width_px": 3978,
+    "height_px": 1930
+  },
+  "typeset_text_color": "#000000",
+  "typeset_font": "SimSun"
+}

@@ -1,0 +1,446 @@
+{
+  "passed": true,
+  "checked_utc": "2026-12-04T15:05:01.139206+00:00",
+  "checks": {
+    "official_store_images": {
+      "passed": true,
+      "details": {
+        "tentree": 1200,
+        "colorfulstandard": 1200,
+        "organicbasics": 721,
+        "kotn": 721
+      }
+    },
+    "raw_image_integrity": {
+      "passed": true,
+      "details": "All 3842 files match recorded SHA256"
+    },
+    "web_inference_coverage": {
+      "passed": true,
+      "details": 3842
+    },
+    "web_ground_truth_boundary": {
+      "passed": true,
+      "details": "Product titles are weak input labels, not independent pixel ground truth"
+    },
+    "benchmark_partition": {
+      "passed": true,
+      "details": {
+        "calibration": 158,
+        "held_out": 1000
+      }
+    },
+    "near_duplicate_group_isolation": {
+      "passed": true,
+      "details": {
+        "minimum_cross_split_dhash_distance": 4
+      }
+    },
+    "benchmark_image_availability": {
+      "passed": true,
+      "details": 1158
+    },
+    "per_image_results": {
+      "passed": true,
+      "details": {
+        "segformer": 1000,
+        "multiview": 1000,
+        "cape": 1000,
+        "course": 1000
+      }
+    },
+    "segformer_coverage": {
+      "passed": true,
+      "details": 1000
+    },
+    "segformer_mean_fg_iou": {
+      "passed": true,
+      "details": 0.8987529600140668
+    },
+    "segformer_mean_dice": {
+      "passed": true,
+      "details": 0.9424437034446752
+    },
+    "segformer_mean_boundary_f1": {
+      "passed": true,
+      "details": 0.8083934997697684
+    },
+    "segformer_latency": {
+      "passed": true,
+      "details": 48.55285000121512
+    },
+    "segformer_semantic_iou": {
+      "passed": true,
+      "details": 0.5747759273508333
+    },
+    "multiview_coverage": {
+      "passed": true,
+      "details": 1000
+    },
+    "multiview_mean_fg_iou": {
+      "passed": true,
+      "details": 0.8975967027549852
+    },
+    "multiview_mean_dice": {
+      "passed": true,
+      "details": 0.941790026880255
+    },
+    "multiview_mean_boundary_f1": {
+      "passed": true,
+      "details": 0.8011816317797427
+    },
+    "multiview_latency": {
+      "passed": true,
+      "details": 137.80340000084834
+    },
+    "multiview_semantic_iou": {
+      "passed": true,
+      "details": 0.5784256677025605
+    },
+    "cape_coverage": {
+      "passed": true,
+      "details": 1000
+    },
+    "cape_mean_fg_iou": {
+      "passed": true,
+      "details": 0.8997365642003988
+    },
+    "cape_mean_dice": {
+      "passed": true,
+      "details": 0.9429942420739225
+    },
+    "cape_mean_boundary_f1": {
+      "passed": true,
+      "details": 0.8003803364876876
+    },
+    "cape_latency": {
+      "passed": true,
+      "details": 386.01815000038187
+    },
+    "cape_semantic_iou": {
+      "passed": true,
+      "details": 0.5799615645226177
+    },
+    "course_coverage": {
+      "passed": true,
+      "details": 1000
+    },
+    "course_mean_fg_iou": {
+      "passed": true,
+      "details": 0.5213726113547754
+    },
+    "course_mean_dice": {
+      "passed": true,
+      "details": 0.6653480079953675
+    },
+    "course_mean_boundary_f1": {
+      "passed": true,
+      "details": 0.33888024813992784
+    },
+    "course_latency": {
+      "passed": true,
+      "details": 120.492900001409
+    },
+    "paired_cape_segformer": {
+      "passed": true,
+      "details": {
+        "mean": 0.0009836041863319491,
+        "recorded_CI": [
+          -5.969773138956659e-05,
+          0.002083532694373077
+        ],
+        "recomputed_CI": [
+          -5.969773138956659e-05,
+          0.002083532694373077
+        ]
+      }
+    },
+    "paired_cape_multiview": {
+      "passed": true,
+      "details": {
+        "mean": 0.0021398614454137053,
+        "recorded_CI": [
+          0.0020006544956812254,
+          0.0022773056617268537
+        ],
+        "recomputed_CI": [
+          0.0020006544956812254,
+          0.0022773056617268537
+        ]
+      }
+    },
+    "paired_segformer_course": {
+      "passed": true,
+      "details": {
+        "mean": 0.3773803486592915,
+        "recorded_CI": [
+          0.36721040495397683,
+          0.3873856410817127
+        ],
+        "recomputed_CI": [
+          0.36721040495397683,
+          0.3873856410817127
+        ]
+      }
+    },
+    "primary_paired_interval_exact": {
+      "passed": true,
+      "details": [
+        -5.969773138956659e-05,
+        0.002083532694373077
+      ]
+    },
+    "web_all_segformer": {
+      "passed": true,
+      "details": 0.6605934409161894
+    },
+    "web_all_multiview": {
+      "passed": true,
+      "details": 0.668141592920354
+    },
+    "web_all_cape": {
+      "passed": true,
+      "details": 0.668141592920354
+    },
+    "web_all_cape_prior": {
+      "passed": true,
+      "details": 0.6887038001041125
+    },
+    "web_colorfulstandard_segformer": {
+      "passed": true,
+      "details": 0.45416666666666666
+    },
+    "web_colorfulstandard_multiview": {
+      "passed": true,
+      "details": 0.4533333333333333
+    },
+    "web_colorfulstandard_cape": {
+      "passed": true,
+      "details": 0.4533333333333333
+    },
+    "web_colorfulstandard_cape_prior": {
+      "passed": true,
+      "details": 0.475
+    },
+    "web_kotn_segformer": {
+      "passed": true,
+      "details": 0.7877947295423023
+    },
+    "web_kotn_multiview": {
+      "passed": true,
+      "details": 0.7905686546463245
+    },
+    "web_kotn_cape": {
+      "passed": true,
+      "details": 0.7905686546463245
+    },
+    "web_kotn_cape_prior": {
+      "passed": true,
+      "details": 0.7947295423023578
+    },
+    "web_organicbasics_segformer": {
+      "passed": true,
+      "details": 0.6171983356449375
+    },
+    "web_organicbasics_multiview": {
+      "passed": true,
+      "details": 0.6352288488210819
+    },
+    "web_organicbasics_cape": {
+      "passed": true,
+      "details": 0.6352288488210819
+    },
+    "web_organicbasics_cape_prior": {
+      "passed": true,
+      "details": 0.6740638002773925
+    },
+    "web_tentree_segformer": {
+      "passed": true,
+      "details": 0.8166666666666667
+    },
+    "web_tentree_multiview": {
+      "passed": true,
+      "details": 0.8291666666666667
+    },
+    "web_tentree_cape": {
+      "passed": true,
+      "details": 0.8291666666666667
+    },
+    "web_tentree_cape_prior": {
+      "passed": true,
+      "details": 0.8475
+    },
+    "model_data_paper_assets": {
+      "passed": true,
+      "details": 12
+    },
+    "five_recent_papers": {
+      "passed": true,
+      "details": 5
+    },
+    "report_minimum_length": {
+      "passed": true,
+      "details": 21838
+    },
+    "prose_minimum_five_lines": {
+      "passed": true,
+      "details": {
+        "paragraphs": 80,
+        "minimum_lines": 5,
+        "minimum_adjacent_difference": 4
+      }
+    },
+    "concise_figure_captions": {
+      "passed": true,
+      "details": {
+        "figures": 13,
+        "maximum_caption_characters": 18
+      }
+    },
+    "additional_website_qualitative_samples": {
+      "passed": true,
+      "details": {
+        "new_figures": 2,
+        "new_images": 16,
+        "image_views": 48,
+        "native_inputs_and_masks_unchanged": true
+      }
+    },
+    "no_empty_word_tables_or_rows": {
+      "passed": true,
+      "details": {
+        "tables_including_nested": 11,
+        "empty_tables": 0,
+        "empty_rows": 0
+      }
+    },
+    "references": {
+      "passed": true,
+      "details": 12
+    },
+    "report_complete_web_results": {
+      "passed": true,
+      "details": {
+        "downloaded": 3842,
+        "evaluated": 3842
+      }
+    },
+    "total_dataset_size": {
+      "passed": true,
+      "details": 5000
+    },
+    "expanded_source_quotas": {
+      "passed": true,
+      "details": {
+        "tentree": 1200,
+        "colorfulstandard": 1200,
+        "organicbasics": 721,
+        "kotn": 721
+      }
+    },
+    "expanded_cohort_coverage": {
+      "passed": true,
+      "details": {
+        "original": 2000,
+        "additional": 1842
+      }
+    },
+    "scientific_figures": {
+      "passed": true,
+      "details": {
+        "figures": 13,
+        "formats": [
+          "PNG",
+          "PDF",
+          "SVG",
+          "RGB TIFF",
+          "provenance manifest"
+        ],
+        "native_raster_schematics": 2
+      }
+    },
+    "manuscript_figure_set": {
+      "passed": true,
+      "details": 13
+    },
+    "figure_export_metadata": {
+      "passed": true,
+      "details": "13 manuscript figures plus 5 scientific demo panels"
+    },
+    "figure_text_canvas_bounds": {
+      "passed": true,
+      "details": 16
+    },
+    "extended_descriptive_analysis": {
+      "passed": true,
+      "details": "Frozen results only; no test-set parameter reselection"
+    },
+    "ppt_slide_count": {
+      "passed": true,
+      "details": 12
+    },
+    "ppt_package_integrity": {
+      "passed": true,
+      "details": "All slide XML parses and ZIP CRC checks pass"
+    },
+    "word_title_and_references": {
+      "passed": true,
+      "details": "Title and references heading present; ZIP intact"
+    },
+    "rendered_artifacts": {
+      "passed": true,
+      "details": {
+        "TeX PDF": 20,
+        "Word": 23,
+        "PowerPoint": 12
+      }
+    },
+    "rendered_document_currency": {
+      "passed": true,
+      "details": "QA page counts and hashes correspond to current documents"
+    },
+    "rendered_slides_currency": {
+      "passed": true,
+      "details": "The current PowerPoint matches the reviewed deck"
+    },
+    "local_upload_demo": {
+      "passed": true,
+      "details": [
+        {
+          "method": "single",
+          "status": 200,
+          "garment_components": 3,
+          "result_bytes": 132706
+        },
+        {
+          "method": "cape",
+          "status": 200,
+          "garment_components": 5,
+          "result_bytes": 133163
+        }
+      ]
+    },
+    "recorded_skill_copies": {
+      "passed": true,
+      "details": {
+        "slides": {
+          "copy": "project archive",
+          "hash_matches": true
+        },
+        "scientific-visualization": {
+          "copy": "installed",
+          "hash_matches": true
+        },
+        "scientific-schematics": {
+          "copy": "installed",
+          "hash_matches": true
+        }
+      }
+    }
+  },
+  "visual_review": "Final revised TeX/Word pages and all 12 slides rendered for authoring-agent visual review; see results/document_manifest.json for current page counts. All manuscript figures and licensed demo panels reviewed.",
+  "not_completed_by_design": [
+    "Author name, student ID, class and actual team allocation await user details",
+    "GitHub publishing is handled by the user"
+  ]
+}

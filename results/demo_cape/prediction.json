@@ -1,0 +1,96 @@
+{
+  "input": "D:\\人工智能算法\\FashionResearch\\examples\\example_1.jpg",
+  "working_image_size": [
+    512,
+    768
+  ],
+  "boxes": [
+    {
+      "label": "dress",
+      "class_id": 4,
+      "box": [
+        252,
+        283,
+        283,
+        373
+      ],
+      "area": 1578
+    },
+    {
+      "label": "dress",
+      "class_id": 4,
+      "box": [
+        29,
+        288,
+        290,
+        603
+      ],
+      "area": 57407
+    },
+    {
+      "label": "footwear",
+      "class_id": 7,
+      "box": [
+        347,
+        629,
+        369,
+        656
+      ],
+      "area": 443
+    },
+    {
+      "label": "footwear",
+      "class_id": 7,
+      "box": [
+        292,
+        657,
+        355,
+        690
+      ],
+      "area": 876
+    },
+    {
+      "label": "footwear",
+      "class_id": 7,
+      "box": [
+        360,
+        657,
+        383,
+        701
+      ],
+      "area": 477
+    }
+  ],
+  "timing": {
+    "base_ms": 76.21199999994133,
+    "multiview_ms": 274.50970000063535
+  },
+  "category_prior": null,
+  "method": "cape",
+  "class_names": [
+    "background",
+    "top",
+    "pants",
+    "skirt",
+    "dress",
+    "hat",
+    "bag",
+    "footwear",
+    "scarf",
+    "belt"
+  ],
+  "box_source": "connected components of garment semantic masks; not Faster R-CNN garment categories",
+  "course_detections": [
+    {
+      "box": [
+        34.48258972167969,
+        44.11810302734375,
+        390.33245849609375,
+        709.6541748046875
+      ],
+      "class_id": 1,
+      "score": 0.9980542659759521
+    }
+  ],
+  "course_ms": 1460.8903999978793
+}

@@ -1,0 +1,74 @@
+{
+  "data/benchmark/instances_attributes_val2020.json": {
+    "source_url": "https://s3.amazonaws.com/ifashionist-dataset/annotations/instances_attributes_val2020.json",
+    "sha256": "f831f415edad12d52acde8b138fe7ebd1592b57bf0dcd6a3b63ba8cabd208223",
+    "bytes": 14533475,
+    "recorded_date": "2026-11-08"
+  },
+  "data/benchmark/val_test2020.zip": {
+    "source_url": "https://s3.amazonaws.com/ifashionist-dataset/images/val_test2020.zip",
+    "sha256": "44eb1685364b6ed6bda4595fe0dc07a252e9b923112b97b24ff4d440751a2acc",
+    "bytes": 236499034,
+    "recorded_date": "2026-11-08"
+  },
+  "models/segformer/config.json": {
+    "source_url": "https://huggingface.co/mattmdjaga/segformer_b2_clothes/resolve/main/config.json",
+    "sha256": "4b5127ca00fe61187b6cc6c232c9e19326ed228683f8f5c221790be9cc196a6e",
+    "bytes": 1727,
+    "recorded_date": "2026-11-08"
+  },
+  "models/segformer/preprocessor_config.json": {
+    "source_url": "https://huggingface.co/mattmdjaga/segformer_b2_clothes/resolve/main/preprocessor_config.json",
+    "sha256": "a608e3a47dcfba8dc052a766babb4b6c963285ab4f176bc6c1eb2b257fd3ad93",
+    "bytes": 271,
+    "recorded_date": "2026-11-08"
+  },
+  "models/segformer/model.safetensors": {
+    "source_url": "https://huggingface.co/mattmdjaga/segformer_b2_clothes/resolve/main/model.safetensors",
+    "sha256": "8f86fd90c567afd4370b3cc3a7e81ed767a632b2832a738331af660acc0c4c68",
+    "bytes": 109493236,
+    "recorded_date": "2026-11-08"
+  },
+  "models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth": {
+    "source_url": "https://download.pytorch.org/models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth",
+    "sha256": "258fb6c638b15964ddcdd1ae0748c5eef1be9e732750120cc857feed3faac384",
+    "bytes": 167502836,
+    "recorded_date": "2026-11-08"
+  },
+  "models/deeplabv3_resnet50_coco-cd0a2569.pth": {
+    "source_url": "https://download.pytorch.org/models/deeplabv3_resnet50_coco-cd0a2569.pth",
+    "sha256": "cd0a25694c4a0f7106b38f4938bf90a874f2f241cc410b8f63c7024399538f06",
+    "bytes": 168312152,
+    "recorded_date": "2026-11-08"
+  },
+  "literature/GarmentSegAgent_2026.pdf": {
+    "source_url": "https://arxiv.org/pdf/2610.36506",
+    "sha256": "392235fabaab460f5c719f5030e3603edbfa1e8a8c0cac5527c3acad58fb95e1",
+    "bytes": 13967838,
+    "recorded_date": "2026-11-08"
+  },
+  "literature/CtrlVTON_2026.pdf": {
+    "source_url": "https://arxiv.org/pdf/2607.09362",
+    "sha256": "4a81674b5327c532b15a13ab9fc4f97fc494a25f52774be205d3122931d7144b",
+    "bytes": 23322177,
+    "recorded_date": "2026-11-08"
+  },
+  "literature/dinov3seg_2026.pdf": {
+    "source_url": "https://arxiv.org/pdf/2603.19531",
+    "sha256": "8ab08a18886e27042e3d1db029dbafb986e928e9bb6f4a8fe335cb82b6437e56",
+    "bytes": 17620253,
+    "recorded_date": "2026-11-08"
+  },
+  "literature/SAM3_2026.pdf": {
+    "source_url": "https://arxiv.org/pdf/2511.16719",
+    "sha256": "19e8a44e7fc33bc6cf237f6b4ac3948a79b33f7ffc62d09012fcac6fc9fb016f",
+    "bytes": 35521939,
+    "recorded_date": "2026-11-08"
+  },
+  "literature/Spectrum_2026.pdf": {
+    "source_url": "https://arxiv.org/pdf/2508.06032",
+    "sha256": "c2794237c4776f1cd58ed3c9bfefe028b67aed76d50aa2dc71c4f2c5961aebfa",
+    "bytes": 43032242,
+    "recorded_date": "2026-11-08"
+  }
+}

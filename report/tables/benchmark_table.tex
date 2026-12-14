@@ -1,0 +1,11 @@
+\caption{1000张留出图片的总体结果，重叠与边界指标单位为百分比，时间为毫秒。}\label{tab:benchmark}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+方法 & 前景IoU & Dice & 边界F1 & 语义mIoU & 中位时间 \\
+\midrule
+课程人物基线 & 52.14 & 66.53 & 33.89 & 不适用 & 120.5 \\
+单视图SegFormer & 89.88 & 94.24 & 80.84 & 57.48 & 48.6 \\
+多视图融合 & 89.76 & 94.18 & 80.12 & 57.84 & 137.8 \\
+CAPE & 89.97 & 94.30 & 80.04 & 58.00 & 386.0 \\
+\bottomrule
+\end{tabular*}

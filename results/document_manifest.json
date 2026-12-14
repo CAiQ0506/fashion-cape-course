@@ -1,0 +1,22 @@
+{
+  "TeX PDF": {
+    "pages": 21,
+    "rendered_pages": 21,
+    "pdf_path": "report/main.pdf",
+    "pdf_sha256": "fd9af13f4bbdc69e77134da8cdde1b30a30887d7a3648fbe64d174b39377f58e",
+    "render_folder": "tex_gallery_final"
+  },
+  "Word": {
+    "pages": 24,
+    "rendered_pages": 24,
+    "pdf_path": "results/qa/word_gallery_final/课程论文.pdf",
+    "pdf_sha256": "f6b7eade9c028bb9822ceaa7230abf0cf2fc98801e594b805c4248a40f37e9d6",
+    "render_folder": "word_gallery_final"
+  },
+  "PowerPoint": {
+    "pages": 12,
+    "rendered_pages": 12,
+    "render_folder": "slides_black_final",
+    "pptx_sha256": "b8f566e9f15968e28ddb34e7714c8a3f69fd5321da19f188bfca5c2cd463b279"
+  }
+}

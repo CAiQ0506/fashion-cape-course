@@ -1,0 +1,21 @@
+{
+  "sources": [
+    "results/tables/per_image_metrics.csv",
+    "results/benchmark_summary.json",
+    "results/tables/paired_metric_analysis.csv"
+  ],
+  "description": "Four panels show paired overlap, the full change distribution, mean effects with intervals, and direction counts.",
+  "transformations": [
+    "48 equal-width full-range bins; inset ±1 pp; no exclusions",
+    "Direction classification uses the existing IoU tolerance of 1e-6, before conversion to percentage points"
+  ],
+  "scipilot_layout_audit": [],
+  "horizontal_crop": {
+    "removed_left_px": 28,
+    "removed_right_px": 22,
+    "width_px": 3977,
+    "height_px": 2530
+  },
+  "typeset_text_color": "#000000",
+  "typeset_font": "SimSun"
+}

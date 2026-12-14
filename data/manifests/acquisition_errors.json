@@ -1,0 +1,654 @@
+[
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-recycled"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/Packshots_11.jpg?v=1731598593&wi"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-swim-sco"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/p9fngwcmlvkth34yx7oq.jpg?v=17236"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_reg"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-extra_hea"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-wonen-organic_cotton-core-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg-ob-women-organic_cotton-flex-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/ybhgykdxeqq4foxvvuah.jpg?v=17235"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dgob-women-organic_cotton-true-s"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-t"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/organic_basics-women-soft_touch-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg-organic-basics_women_organic-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-swim-sco"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/men-organic_cotton-true_relaxed_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dgob-women-soft_touch_veil-tee-b"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-recycled"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_reg"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-women-organic_cotton-core-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dgob_organic_cotton-core_crew_ri"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dgob-women-soft_knit-maxi_skirt-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dgob-women-organic_cotton-true-s"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/sxfe6iytatl2fpxknlqx.jpg?v=17246"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-regular_f"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-extra_hea"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/cqt2mfxyz1mjrph7su0w.jpg?v=17235"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/ozyjvzimu1afrsieffbs.jpg?v=17243"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-r"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-f"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/blgoflsn5g0ap8pqr3jo.jpg?v=17235"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-womens-organic_cotton-easy"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dgob_organic_cotton-core_logo_cr"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-regular_f"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/pglj3jkeartknk2cnnhs.jpg?v=17243"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/bzjgtv6mdxtordyslk6b.jpg?v=17241"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dgob_organic_cotton-core-rib-con"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-b"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-womens-organic_cotton-easy"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/euxdxdy5ethmwipbf5tc.jpg?v=17235"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/morov1ta6yihntc9osxl.jpg?v=17241"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-wonen-organic_cotton-core-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-women-organic_cotton-core-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-recycled"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-wonen-organic_cotton-core-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-t"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-r"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/krpjlxlw9dvfqkpke8qm.jpg?v=17235"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_reg"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_reg"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-recycled"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-t"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-boxy_fit_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-boxy_fit_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-recycled"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-extra_hea"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-organic_cotton-easy-b"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/c01s6k1bubjofu1voiwn.jpg?v=17246"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/organic_basics-organic_cotton-co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-men-organic_cotton-core-ic"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-boxy_fit_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-women-organic_cotton-core-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/kdzpth9s4bc9oa2zt6ul.jpg?v=17241"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/qfelbhrzb4ldmhom9uvr.jpg?v=17552"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg-organic-basics_women_organic-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/i3ao5ycl61ih0iheu7i8.jpg?v=17552"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-swim-longl"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-boxy_fit_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-s"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-b"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/organic_basics-women-organic_cot"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/tdcblybzmnxygpshxkgg.jpg?v=17236"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/Packshots_26.jpg?v=1732021724&wi"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-swim-longl"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/obj0elwqov4ynmgvqjjn.jpg?v=17246"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_reg"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/ngdb57qurgpwmgwuslsq.jpg?v=17246"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-recycled"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/d2o7vopjptvhfruwk00q.jpg?v=17246"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-women-organic_cotton-core-"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-heavy_box"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/ephufddrhm3ef20pvoys.jpg?v=17238"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-extra_hea"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/bbulukepkwi8cw27t8gc.jpg?v=17236"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/j4hisnuicgnfcqma86sp.jpg?v=17236"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-boxy_fit_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-r"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-regular_f"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-men-organic_co"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/Organic_Basics_Day_17_30-07-25_3"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-recycled_nylon"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/qta0dgxcbakriwrhopqj.jpg?v=17246"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/agkhkdkqayypvqbjhdrz.jpg?v=17235"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-active-b"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dgob-women-organic_cotton-true-s"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-regular_f"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-boxy_fit_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-organic_cotton"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-organic_"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_organic_basics-women-swim-und"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/ebh0tkovptslxcuo6ahw.jpg?v=17243"
+  },
+  {
+    "store": "organicbasics",
+    "error": "SSLError: HTTPSConnectionPool(host='cdn.shopify.com', port=443): Max retries exceeded with url: /s/files/1/0636/2284/0540/files/dg_ob-mens-true_cotton-regular_f"
+  }
+]

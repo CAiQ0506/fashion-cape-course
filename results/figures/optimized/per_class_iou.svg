@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="465.803519pt" height="199.237244pt" viewBox="3.36060256 0 465.803519 199.237244" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T23:49:18.740766</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 199.237244 
+L 472.524724 199.237244 
+L 472.524724 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 54.26 121.207953 
+L 464.064724 121.207953 
+L 464.064724 32.767008 
+L 54.26 32.767008 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pbe52d51a66)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABqwAAAFxCAYAAAAGU4neAAANRklEQVR4nO3bsU3FMBRA0eQTgURBARUFPeuzBTuwAB0FDYIi7EDhK/HOWSBPLiw7V95fXt/ODYY5ri71CLDc4/2dVWeU94/PegRYzhmHiW5vrusRYKmv7x8rzjjPTw/1CAAs4K89AAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACA1LG33wcAAIA/c6cFAID/wQsrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAqWPb93YCAJaw2zONIw4TnedZjwDrOeQwjJ0eYIaLSy0DeWEFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAABgK/0CqMUQstpWwKoAAAAASUVORK5CYII=" id="imagebba8fe074e" transform="scale(1 -1) translate(0 -88.56)" x="54.24" y="-32.677244" width="409.92" height="88.56"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="77.026929" y="27.88107" transform="rotate(-0 77.026929 27.88107)">top</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="122.560787" y="27.88107" transform="rotate(-0 122.560787 27.88107)">pants</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="168.094646" y="27.88107" transform="rotate(-0 168.094646 27.88107)">skirt</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="213.628504" y="27.88107" transform="rotate(-0 213.628504 27.88107)">dress</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="259.162362" y="27.88107" transform="rotate(-0 259.162362 27.88107)">hat</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="304.69622" y="27.88107" transform="rotate(-0 304.69622 27.88107)">bag</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="350.230079" y="27.88107" transform="rotate(-0 350.230079 27.88107)">footwear</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="395.763937" y="27.88107" transform="rotate(-0 395.763937 27.88107)">scarf</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 6.3px; font-family: 'SimSun'; text-anchor: middle" x="441.297795" y="27.88107" transform="rotate(-0 441.297795 27.88107)">belt</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <path d="M 54.26 121.207953 
+L 54.26 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_12">
+      <path d="M 99.793858 121.207953 
+L 99.793858 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_14">
+      <path d="M 145.327717 121.207953 
+L 145.327717 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_16">
+      <path d="M 190.861575 121.207953 
+L 190.861575 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_18">
+      <path d="M 236.395433 121.207953 
+L 236.395433 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_20">
+      <path d="M 281.929291 121.207953 
+L 281.929291 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_22">
+      <path d="M 327.46315 121.207953 
+L 327.46315 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23"/>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_24">
+      <path d="M 372.997008 121.207953 
+L 372.997008 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_25"/>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_26">
+      <path d="M 418.530866 121.207953 
+L 418.530866 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27"/>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_28">
+      <path d="M 464.064724 121.207953 
+L 464.064724 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_30"/>
+     <g id="text_10">
+      <text style="font-size: 7.2px; font-family: 'SimSun'; text-anchor: end" x="50.26" y="50.600915" transform="rotate(-0 50.26 50.600915)">Single view</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_31"/>
+     <g id="text_11">
+      <text style="font-size: 7.2px; font-family: 'SimSun'; text-anchor: end" x="50.26" y="80.08123" transform="rotate(-0 50.26 80.08123)">Multi-view</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_32"/>
+     <g id="text_12">
+      <text style="font-size: 7.2px; font-family: 'SimSun'; text-anchor: end" x="50.26" y="109.561545" transform="rotate(-0 50.26 109.561545)">CAPE</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_33">
+      <path d="M 54.26 32.767008 
+L 464.064724 32.767008 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34"/>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_35">
+      <path d="M 54.26 62.247323 
+L 464.064724 62.247323 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_37">
+      <path d="M 54.26 91.727638 
+L 464.064724 91.727638 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_38"/>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_39">
+      <path d="M 54.26 121.207953 
+L 464.064724 121.207953 
+" clip-path="url(#pbe52d51a66)" style="fill: none; stroke: #ffffff; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_40"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="77.026929" y="49.950915" transform="rotate(-0 77.026929 49.950915)">77.9</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="122.560787" y="49.950915" transform="rotate(-0 122.560787 49.950915)">75.1</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="168.094646" y="49.950915" transform="rotate(-0 168.094646 49.950915)">48.7</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="213.628504" y="49.950915" transform="rotate(-0 213.628504 49.950915)">73.2</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="259.162362" y="49.950915" transform="rotate(-0 259.162362 49.950915)">71.2</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="304.69622" y="49.950915" transform="rotate(-0 304.69622 49.950915)">58.7</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="350.230079" y="49.950915" transform="rotate(-0 350.230079 49.950915)">68.8</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="395.763937" y="49.950915" transform="rotate(-0 395.763937 49.950915)">22.6</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="441.297795" y="49.950915" transform="rotate(-0 441.297795 49.950915)">21.0</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="77.026929" y="79.43123" transform="rotate(-0 77.026929 79.43123)">78.8</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="122.560787" y="79.43123" transform="rotate(-0 122.560787 79.43123)">75.2</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="168.094646" y="79.43123" transform="rotate(-0 168.094646 79.43123)">49.8</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="213.628504" y="79.43123" transform="rotate(-0 213.628504 79.43123)">74.6</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="259.162362" y="79.43123" transform="rotate(-0 259.162362 79.43123)">69.8</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="304.69622" y="79.43123" transform="rotate(-0 304.69622 79.43123)">59.3</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="350.230079" y="79.43123" transform="rotate(-0 350.230079 79.43123)">68.1</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="395.763937" y="79.43123" transform="rotate(-0 395.763937 79.43123)">22.6</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="441.297795" y="79.43123" transform="rotate(-0 441.297795 79.43123)">22.3</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="77.026929" y="108.911545" transform="rotate(-0 77.026929 108.911545)">79.0</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="122.560787" y="108.911545" transform="rotate(-0 122.560787 108.911545)">75.5</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="168.094646" y="108.911545" transform="rotate(-0 168.094646 108.911545)">49.8</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="213.628504" y="108.911545" transform="rotate(-0 213.628504 108.911545)">74.7</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="259.162362" y="108.911545" transform="rotate(-0 259.162362 108.911545)">70.0</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="304.69622" y="108.911545" transform="rotate(-0 304.69622 108.911545)">59.5</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="350.230079" y="108.911545" transform="rotate(-0 350.230079 108.911545)">68.5</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="395.763937" y="108.911545" transform="rotate(-0 395.763937 108.911545)">22.6</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.8px; font-family: 'SimSun'; text-anchor: middle" x="441.297795" y="108.911545" transform="rotate(-0 441.297795 108.911545)">22.4</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 282.505669 137.79063 
+L 464.064724 137.79063 
+L 464.064724 132.926378 
+L 282.505669 132.926378 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAvUAAAAUCAYAAAANxcKDAAABMUlEQVR4nO3WwUrFMBAF0Kf//7uCC2HciFBoXiamaK+cs2ubNMkkLffl7f2jHieqdzG5e3wwbDPoUJOOrfcdxu/N4Lt9o/mxyXyinRmcl/sP6v7Lte+Me/54UJu17X7SflCbnT2u/XoMa3DJebvvujszW/5277bu1lh1wbp3/is7tZ8XsH5Yy+V9be1lXVLj3lkZvmk6h9ORGuvbOxPz9S3/W1tnor8no5r2xlz8t15Vj9rYq/on61jNEzXo+3XV+nbr/ut4Np/X89sAAEAKoR4AAMIJ9QAAEE6oBwCAcEI9AACEE+oBACCcUA8AAOGEegAACCfUAwBAOKEeAADCCfUAABBOqAcAgHBCPQAAhBPqAQAgnFAPAADhhHoAAAgn1AMAQDihHgAAwgn1AADwyPYJ9ODLSHEG3xcAAAAASUVORK5CYII=" id="imagee028a5c600" transform="scale(1 -1) translate(0 -4.8)" x="282.48" y="-132.96" width="181.68" height="4.8"/>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_20">
+     <g id="line2d_41">
+      <defs>
+       <path id="m0408743a19" d="M 0 0 
+L 0 2 
+" style="stroke: #17304c; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m0408743a19" x="282.505669" y="137.79063" style="fill: #17304c; stroke: #17304c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 6px; font-family: 'SimSun'; text-anchor: middle" x="282.505669" y="145.94688" transform="rotate(-0 282.505669 145.94688)">0</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#m0408743a19" x="327.895433" y="137.79063" style="fill: #17304c; stroke: #17304c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 6px; font-family: 'SimSun'; text-anchor: middle" x="327.895433" y="145.94688" transform="rotate(-0 327.895433 145.94688)">25</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m0408743a19" x="373.285197" y="137.79063" style="fill: #17304c; stroke: #17304c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 6px; font-family: 'SimSun'; text-anchor: middle" x="373.285197" y="145.94688" transform="rotate(-0 373.285197 145.94688)">50</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#m0408743a19" x="418.674961" y="137.79063" style="fill: #17304c; stroke: #17304c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="font-size: 6px; font-family: 'SimSun'; text-anchor: middle" x="418.674961" y="145.94688" transform="rotate(-0 418.674961 145.94688)">75</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#m0408743a19" x="464.064724" y="137.79063" style="fill: #17304c; stroke: #17304c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text style="font-size: 6px; font-family: 'SimSun'; text-anchor: middle" x="464.064724" y="145.94688" transform="rotate(-0 464.064724 145.94688)">100</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="LineCollection_1"/>
+   <g id="patch_4">
+    <path d="M 282.505669 137.79063 
+L 282.505669 135.358504 
+L 282.505669 132.926378 
+L 464.064724 132.926378 
+L 464.064724 135.358504 
+L 464.064724 137.79063 
+L 282.505669 137.79063 
+z
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_5">
+    <path d="M 54.26 195.277244 
+L 464.064724 195.277244 
+L 464.064724 166.091732 
+L 54.26 166.091732 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p0d558b3853)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABqwAAAB6CAYAAADK43KpAAAEmklEQVR4nO3ZMY5BYQCFUVRDJSrRWMDsfx1sQKKTvMJEQ6IYdvG+4j9nBTe3/Zbny/RZwGD223U9AWZ3+3t5naE8nu96Aszu9zN5neHcd8d6AszqsP73OMNZ/WzqCTC70/XhdYazqgcAAAAAAAAwNsEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAKcEKAAAAAACAlGAFAAAAAABASrACAAAAAAAgJVgBAAAAAACQEqwAAAAAAABICVYAAAAAAACkBCsAAAAAAABSghUAAAAAAAApwQoAAAAAAICUYAUAAAAAAEBKsAIAAAAAACAlWAEAAAAAAJASrAAAAAAAAEgJVgAAAAAAAKQEKwAAAAAAAFKCFQAAAAAAACnBCgAAAAAAgJRgBQAAAAAAQEqwAgAAAAAAICVYAQAAAAAAkBKsAAAAAAAASAlWAAAAAAAApAQrAAAAAAAAUoIVAAAAAAAAi9IXquoRcW4gvjsAAAAASUVORK5CYII=" id="imageeb4163e9d3" transform="scale(1 -1) translate(0 -29.28)" x="54.24" y="-166.117244" width="409.92" height="29.28"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_8">
+     <g id="line2d_46"/>
+     <g id="text_45">
+      <text style="font-size: 7.2px; font-family: 'SimSun'; text-anchor: end" x="50.76" y="183.778238" transform="rotate(-0 50.76 183.778238)">CAPE - single</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="77.026929" y="183.271988" transform="rotate(-0 77.026929 183.271988)">+1.05</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="122.560787" y="183.271988" transform="rotate(-0 122.560787 183.271988)">+0.39</text>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="168.094646" y="183.271988" transform="rotate(-0 168.094646 183.271988)">+1.09</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="213.628504" y="183.271988" transform="rotate(-0 213.628504 183.271988)">+1.52</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="259.162362" y="183.271988" transform="rotate(-0 259.162362 183.271988)">-1.20</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="304.69622" y="183.271988" transform="rotate(-0 304.69622 183.271988)">+0.82</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="350.230079" y="183.271988" transform="rotate(-0 350.230079 183.271988)">-0.36</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="395.763937" y="183.271988" transform="rotate(-0 395.763937 183.271988)">-0.06</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'SimSun'; text-anchor: middle" x="441.297795" y="183.271988" transform="rotate(-0 441.297795 183.271988)">+1.42</text>
+   </g>
+  </g>
+  <g id="patch_6">
+   <path d="M 54.26 15.31 
+L 464.064724 15.31 
+L 464.064724 3.96 
+L 54.26 3.96 
+z
+" style="fill: #eaf0f7"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 54.26 162.83834 
+L 464.064724 162.83834 
+L 464.064724 151.48834 
+L 54.26 151.48834 
+z
+" style="fill: #eaf0f7"/>
+  </g>
+  <g id="text_55">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'SimSun'; text-anchor: start" x="58.41" y="12.51" transform="rotate(-0 58.41 12.51)">A</text>
+  </g>
+  <g id="text_56">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'SimSun'; text-anchor: start" x="70.36" y="12.51" transform="rotate(-0 70.36 12.51)">Per-class semantic IoU (%)</text>
+  </g>
+  <g id="text_57">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'SimSun'; text-anchor: start" x="58.41" y="160.03834" transform="rotate(-0 58.41 160.03834)">B</text>
+  </g>
+  <g id="text_58">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'SimSun'; text-anchor: start" x="70.36" y="160.03834" transform="rotate(-0 70.36 160.03834)">CAPE minus single view (pp)</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbe52d51a66">
+   <rect x="54.26" y="32.767008" width="409.804724" height="88.440945"/>
+  </clipPath>
+  <clipPath id="p0d558b3853">
+   <rect x="54.26" y="166.091732" width="409.804724" height="29.185512"/>
+  </clipPath>
+ </defs>
+</svg>

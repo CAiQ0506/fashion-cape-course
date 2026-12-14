@@ -1,0 +1,24 @@
+{
+  "generator": "Codex built-in GPT Image",
+  "figure_type": "raster schematic",
+  "source": "assets/diagrams/refinement_mechanism.png",
+  "source_sha256": "8aa62cb82b6bcc0a5f72b012c52eb19208b9259232cba5b82ff81d4765790ca7",
+  "prompt_record": "assets/diagrams/绘制提示词.md",
+  "native_pixels": [
+    1920,
+    819
+  ],
+  "crop_box_xyxy": [
+    12,
+    0,
+    1908,
+    819
+  ],
+  "physical_size_mm": [
+    180.71249999999998,
+    78.0609375
+  ],
+  "effective_ppi_at_export_width": 266.4918032786885,
+  "review": "Checked each connector endpoint and label against the implementation and experiment protocol.",
+  "formats": "PNG and RGB TIFF retain the cropped native pixels. PDF and SVG embed the same raster."
+}

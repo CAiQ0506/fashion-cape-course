@@ -1,0 +1,86 @@
+{
+  "criterion": [
+    "largest gain",
+    "median change",
+    "largest loss"
+  ],
+  "image_ids": [
+    20495,
+    18374,
+    10727
+  ],
+  "display_regions": [
+    {
+      "image_id": 20495,
+      "criterion": "Largest gain",
+      "roi_working_xyxy": [
+        142,
+        194,
+        289,
+        341
+      ],
+      "roi_native_xyxy": [
+        284,
+        388,
+        578,
+        682
+      ],
+      "native_size": [
+        1024,
+        682
+      ],
+      "working_size": [
+        512,
+        341
+      ]
+    },
+    {
+      "image_id": 18374,
+      "criterion": "Median change",
+      "roi_working_xyxy": [
+        307,
+        72,
+        453,
+        218
+      ],
+      "roi_native_xyxy": [
+        614,
+        144,
+        906,
+        436
+      ],
+      "native_size": [
+        1024,
+        682
+      ],
+      "working_size": [
+        512,
+        341
+      ]
+    },
+    {
+      "image_id": 10727,
+      "criterion": "Largest loss",
+      "roi_working_xyxy": [
+        126,
+        296,
+        342,
+        512
+      ],
+      "roi_native_xyxy": [
+        252,
+        592,
+        683,
+        1024
+      ],
+      "native_size": [
+        683,
+        1024
+      ],
+      "working_size": [
+        342,
+        512
+      ]
+    }
+  ]
+}

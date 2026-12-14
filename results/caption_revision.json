@@ -1,0 +1,82 @@
+[
+  {
+    "figure_label": "fig:dataset",
+    "old_caption": "官网标题类别与人工标注的类别多样性。A，\\WebN 张官网图片按标题类别和站点统计。B，1000张Fashionpedia留出图按单图目标服装类别数统计，纵轴为图像占比。背景和忽略区域不计入类别数，零类别图片仍计入总数。",
+    "new_caption": "官网标题类别与留出图的服装类别多样性",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:pipeline",
+    "old_caption": "数据、校准与留出评价的组织方式，以及服装解析系统流程。官网标题先验仅用于网页商品模式，人工测试标签不进入模型输入或参数选择。",
+    "new_caption": "数据划分与服装解析流程",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:cape",
+    "old_caption": "CAPE的置信度门控、RGB边缘传播与可选标题先验。迭代以融合概率初始化，并由置信度门控和八邻域权重控制。标题先验仅用于商品图推理。",
+    "new_caption": "CAPE边缘传播与标题条件分支",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:benchmark",
+    "old_caption": "1000张留出图片上的四项结果：前景IoU、九类语义IoU、边界F1及实测推理开销。点形和颜色共同区分方法；前景误差线为95\\%图像级bootstrap区间。课程模型的服装语义指标不适用。",
+    "new_caption": "留出集总体性能与推理开销对照",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:paired",
+    "old_caption": "1000张留出图片上的逐图配对结果。A，单视图与CAPE的前景IoU；B，CAPE相对单视图的完整差值分布及中央区间放大；C，两组比较的平均差与95\\%配对置信区间；D，CAPE相对单视图的变化方向，按$10^{-6}$阈值计数。",
+    "new_caption": "单视图与CAPE的逐图配对结果",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:calibration",
+    "old_caption": "158张校准图片上的完整传播参数网格。文字为绝对前景IoU，色阶为相对无传播多视图的变化；描边标出实际选定配置。该图不使用留出结果调参。",
+    "new_caption": "校准集传播参数网格",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:classiou",
+    "old_caption": "九类服装的语义IoU，不含背景类。A，各方法的类别IoU使用统一色标。B，CAPE相对单视图的IoU变化，单位为百分点。",
+    "new_caption": "九类服装IoU及CAPE相对变化",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:qualitative",
+    "old_caption": "最大改善、变化中位与最大退化案例。各方法展示相同完整视野和相同局部区域；下方小图为虚线框内的放大。科学对比采用语义轮廓叠加，组件框另见交互演示。灰色人工标注区域被忽略；所有预测像素保留。",
+    "new_caption": "留出集改善、中位与退化案例",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:failure",
+    "old_caption": "冻结预测的探索性误差分析。A，按真实服装占比四分位计算的配对IoU变化，每组250张，95\\%区间未作多重比较校正。B，CAPE行归一化语义混淆矩阵，每行合计100\\%，仅标出不低于2\\%的数值，bg表示背景。",
+    "new_caption": "服装面积分层与语义混淆",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:webagreement",
+    "old_caption": "官网商品图的标题弱标签一致性。四个站点合计\\WebN 张，各站数量见数据章节。总体误差线为图像级bootstrap的95\\%区间。空心点表示以标题为输入条件，其一致率衡量输出与标题条件的吻合程度。",
+    "new_caption": "官网标题弱标签一致性",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:webexamples",
+    "old_caption": "官网图像部署示例。每个品牌展示采集顺序中首次出现的两种不同弱类别，不依据输出质量筛选；这些图像没有像素级人工标注。",
+    "new_caption": "官网跨品牌商品图解析对照",
+    "explanation_location": "Related prose in the same subsection; experimental protocol and selection criteria retained."
+  },
+  {
+    "figure_label": "fig:webadditional",
+    "old_caption": null,
+    "new_caption": "官网补充类别商品图解析对照",
+    "status": "new_figure",
+    "explanation_location": "补充商品样本与条件分歧"
+  },
+  {
+    "figure_label": "fig:webdisagreement",
+    "old_caption": null,
+    "new_caption": "官网标题分歧样本解析对照",
+    "status": "new_figure",
+    "explanation_location": "补充商品样本与条件分歧"
+  }
+]

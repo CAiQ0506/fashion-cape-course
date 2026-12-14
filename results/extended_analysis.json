@@ -1,0 +1,169 @@
+{
+  "analysis_type": "Post-hoc descriptive analysis of existing held-out results; not used for model selection. Quartile intervals are unadjusted descriptive 95% image-bootstrap CIs.",
+  "n_images": 1000,
+  "metrics": [
+    {
+      "metric": "fg_iou",
+      "n_images": 1000,
+      "mean_difference": 0.0009836041863319491,
+      "median_difference": 0.0016361956559791668,
+      "ci_low": -5.969773138956659e-05,
+      "ci_high": 0.002083532694373077,
+      "n_improved": 645,
+      "n_worsened": 352,
+      "n_unchanged": 3
+    },
+    {
+      "metric": "dice",
+      "n_images": 1000,
+      "mean_difference": 0.0005505386292472172,
+      "median_difference": 0.0008577169947505681,
+      "ci_low": -0.00015206866195833463,
+      "ci_high": 0.001307798522495894,
+      "n_improved": 645,
+      "n_worsened": 352,
+      "n_unchanged": 3
+    },
+    {
+      "metric": "boundary_f1",
+      "n_images": 1000,
+      "mean_difference": -0.008013163282080717,
+      "median_difference": -0.006287496616645294,
+      "ci_low": -0.009781069318065166,
+      "ci_high": -0.006327271332991541,
+      "n_improved": 347,
+      "n_worsened": 649,
+      "n_unchanged": 4
+    }
+  ],
+  "occupancy_groups": [
+    {
+      "quartile": "Q1",
+      "n_images": 250,
+      "occupancy_min": 0.0,
+      "occupancy_max": 0.0854277401026393,
+      "single_mean_iou": 0.8164363572198106,
+      "cape_mean_iou": 0.8169107346489065,
+      "paired_mean_difference": 0.0004743774290959828,
+      "ci_low": -0.002863094710456663,
+      "ci_high": 0.004156690185368773
+    },
+    {
+      "quartile": "Q2",
+      "n_images": 250,
+      "occupancy_min": 0.08550587016574586,
+      "occupancy_max": 0.12835229349415206,
+      "single_mean_iou": 0.9081642850642937,
+      "cape_mean_iou": 0.9094330251339113,
+      "paired_mean_difference": 0.0012687400696174743,
+      "ci_low": 7.571176145184076e-05,
+      "ci_high": 0.0025377020100878444
+    },
+    {
+      "quartile": "Q3",
+      "n_images": 250,
+      "occupancy_min": 0.1286499343832021,
+      "occupancy_max": 0.18611049107142857,
+      "single_mean_iou": 0.9316824232685734,
+      "cape_mean_iou": 0.9334377634430009,
+      "paired_mean_difference": 0.0017553401744275696,
+      "ci_low": 0.0005166328358006857,
+      "ci_high": 0.0031496499228453006
+    },
+    {
+      "quartile": "Q4",
+      "n_images": 250,
+      "occupancy_min": 0.18683386796357615,
+      "occupancy_max": 0.4517367798222614,
+      "single_mean_iou": 0.9387287745035898,
+      "cape_mean_iou": 0.9391647335757766,
+      "paired_mean_difference": 0.0004359590721867699,
+      "ci_low": -0.001135614545610214,
+      "ci_high": 0.0017863406067549206
+    }
+  ],
+  "latency": [
+    {
+      "method": "cape",
+      "n_images": 1000,
+      "q25_ms": 342.05015000134154,
+      "median_ms": 386.01815000038187,
+      "q75_ms": 438.9747000013813,
+      "p95_ms": 540.9799700026268
+    },
+    {
+      "method": "course",
+      "n_images": 1000,
+      "q25_ms": 115.67692499920668,
+      "median_ms": 120.492900001409,
+      "q75_ms": 127.23887500123965,
+      "p95_ms": 141.72482999802014
+    },
+    {
+      "method": "multiview",
+      "n_images": 1000,
+      "q25_ms": 130.4253750022326,
+      "median_ms": 137.80340000084834,
+      "q75_ms": 148.14375000059954,
+      "p95_ms": 180.2712899983817
+    },
+    {
+      "method": "segformer",
+      "n_images": 1000,
+      "q25_ms": 46.15247500078112,
+      "median_ms": 48.55285000121512,
+      "q75_ms": 52.48034999931406,
+      "p95_ms": 63.045459999193554
+    }
+  ],
+  "class_support": [
+    {
+      "class": "top",
+      "n_images": 605,
+      "gt_pixels": 9014590
+    },
+    {
+      "class": "pants",
+      "n_images": 360,
+      "gt_pixels": 3201515
+    },
+    {
+      "class": "skirt",
+      "n_images": 147,
+      "gt_pixels": 1707181
+    },
+    {
+      "class": "dress",
+      "n_images": 427,
+      "gt_pixels": 9002436
+    },
+    {
+      "class": "hat",
+      "n_images": 66,
+      "gt_pixels": 155997
+    },
+    {
+      "class": "bag",
+      "n_images": 180,
+      "gt_pixels": 586702
+    },
+    {
+      "class": "footwear",
+      "n_images": 691,
+      "gt_pixels": 879045
+    },
+    {
+      "class": "scarf",
+      "n_images": 41,
+      "gt_pixels": 186026
+    },
+    {
+      "class": "belt",
+      "n_images": 143,
+      "gt_pixels": 138564
+    }
+  ],
+  "ignored_pixel_fraction_mean": 0.006008338884780683,
+  "mean_garment_fraction": 0.14181165973560364,
+  "mean_garment_classes": 2.66
+}
