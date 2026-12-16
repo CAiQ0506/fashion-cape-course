@@ -1,8 +1,145 @@
 {
+  "selection_metric": "mean foreground IoU on calibration images only",
+  "n_calibration": 158,
   "selected": {
     "strength": 0.9,
     "sigma": 0.1,
     "threshold": 0.85,
     "iterations": 2
-  }
+  },
+  "candidates": [
+    {
+      "strength": 0,
+      "sigma": 0.1,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8977982094001559
+    },
+    {
+      "strength": 0.3,
+      "sigma": 0.05,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8984007611572798
+    },
+    {
+      "strength": 0.3,
+      "sigma": 0.05,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.8988700185045531
+    },
+    {
+      "strength": 0.3,
+      "sigma": 0.1,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8984030696568304
+    },
+    {
+      "strength": 0.3,
+      "sigma": 0.1,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.8988804768510322
+    },
+    {
+      "strength": 0.3,
+      "sigma": 0.2,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8982684542395274
+    },
+    {
+      "strength": 0.3,
+      "sigma": 0.2,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.8987005436686263
+    },
+    {
+      "strength": 0.6,
+      "sigma": 0.05,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8988970260654693
+    },
+    {
+      "strength": 0.6,
+      "sigma": 0.05,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.8995931582170996
+    },
+    {
+      "strength": 0.6,
+      "sigma": 0.1,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8989116824882429
+    },
+    {
+      "strength": 0.6,
+      "sigma": 0.1,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.8996260469532261
+    },
+    {
+      "strength": 0.6,
+      "sigma": 0.2,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8987200069583952
+    },
+    {
+      "strength": 0.6,
+      "sigma": 0.2,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.8993345516985684
+    },
+    {
+      "strength": 0.9,
+      "sigma": 0.05,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8992787609351441
+    },
+    {
+      "strength": 0.9,
+      "sigma": 0.05,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.900062447230309
+    },
+    {
+      "strength": 0.9,
+      "sigma": 0.1,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.8993584338455157
+    },
+    {
+      "strength": 0.9,
+      "sigma": 0.1,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.9001413280487471
+    },
+    {
+      "strength": 0.9,
+      "sigma": 0.2,
+      "threshold": 0.85,
+      "iterations": 1,
+      "calibration_mean_fg_iou": 0.89909522254462
+    },
+    {
+      "strength": 0.9,
+      "sigma": 0.2,
+      "threshold": 0.85,
+      "iterations": 2,
+      "calibration_mean_fg_iou": 0.8998052225778708
+    }
+  ]
 }

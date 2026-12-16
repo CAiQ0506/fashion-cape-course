@@ -1,0 +1,176 @@
+{
+  "total_images": 5000,
+  "website_images": 3842,
+  "calibration_images": 158,
+  "held_out_images": 1000,
+  "website_image_bytes": 316945801,
+  "benchmark_image_bytes": 84727284,
+  "stores": {
+    "tentree": 1200,
+    "colorfulstandard": 1200,
+    "organicbasics": 721,
+    "kotn": 721
+  },
+  "categories": {
+    "pants": 634,
+    "top": 2342,
+    "dress": 122,
+    "hat": 324,
+    "bag": 35,
+    "footwear": 255,
+    "skirt": 63,
+    "scarf": 67
+  },
+  "cohorts": {
+    "original": 2000,
+    "additional": 1842
+  },
+  "exact_unique_images": 3842,
+  "unique_product_pages": 3842,
+  "distinct_image_files_by_sha256": 5000,
+  "source_manifest_sha256": "a9ce4fa41122f3233a68b8c1955b7c9704b64b31dec311630c201bc886841f9f",
+  "frozen_parameters_sha256": "f614fde98e60fc826f6fc3fb89ef9eff1164c80bbdfd16067f4f2d195800b710",
+  "title_consistency_by_category": [
+    {
+      "store": "all",
+      "method": "segformer",
+      "n_images": 3842,
+      "n_categories": 8,
+      "category_macro_agreement": 0.46556383329072276
+    },
+    {
+      "store": "all",
+      "method": "multiview",
+      "n_images": 3842,
+      "n_categories": 8,
+      "category_macro_agreement": 0.4786916425623311
+    },
+    {
+      "store": "all",
+      "method": "cape",
+      "n_images": 3842,
+      "n_categories": 8,
+      "category_macro_agreement": 0.4786916425623311
+    },
+    {
+      "store": "all",
+      "method": "cape_prior",
+      "n_images": 3842,
+      "n_categories": 8,
+      "category_macro_agreement": 0.5038473868422635
+    },
+    {
+      "store": "colorfulstandard",
+      "method": "segformer",
+      "n_images": 1200,
+      "n_categories": 6,
+      "category_macro_agreement": 0.41317758404351085
+    },
+    {
+      "store": "colorfulstandard",
+      "method": "multiview",
+      "n_images": 1200,
+      "n_categories": 6,
+      "category_macro_agreement": 0.4168682973485593
+    },
+    {
+      "store": "colorfulstandard",
+      "method": "cape",
+      "n_images": 1200,
+      "n_categories": 6,
+      "category_macro_agreement": 0.4168682973485593
+    },
+    {
+      "store": "colorfulstandard",
+      "method": "cape_prior",
+      "n_images": 1200,
+      "n_categories": 6,
+      "category_macro_agreement": 0.4324721576404312
+    },
+    {
+      "store": "kotn",
+      "method": "segformer",
+      "n_images": 721,
+      "n_categories": 7,
+      "category_macro_agreement": 0.4352950424161624
+    },
+    {
+      "store": "kotn",
+      "method": "multiview",
+      "n_images": 721,
+      "n_categories": 7,
+      "category_macro_agreement": 0.4367466070144098
+    },
+    {
+      "store": "kotn",
+      "method": "cape",
+      "n_images": 721,
+      "n_categories": 7,
+      "category_macro_agreement": 0.4367466070144098
+    },
+    {
+      "store": "kotn",
+      "method": "cape_prior",
+      "n_images": 721,
+      "n_categories": 7,
+      "category_macro_agreement": 0.44144492485941056
+    },
+    {
+      "store": "organicbasics",
+      "method": "segformer",
+      "n_images": 721,
+      "n_categories": 8,
+      "category_macro_agreement": 0.3485786414702253
+    },
+    {
+      "store": "organicbasics",
+      "method": "multiview",
+      "n_images": 721,
+      "n_categories": 8,
+      "category_macro_agreement": 0.36408617094802076
+    },
+    {
+      "store": "organicbasics",
+      "method": "cape",
+      "n_images": 721,
+      "n_categories": 8,
+      "category_macro_agreement": 0.36408617094802076
+    },
+    {
+      "store": "organicbasics",
+      "method": "cape_prior",
+      "n_images": 721,
+      "n_categories": 8,
+      "category_macro_agreement": 0.3761362634864973
+    },
+    {
+      "store": "tentree",
+      "method": "segformer",
+      "n_images": 1200,
+      "n_categories": 7,
+      "category_macro_agreement": 0.5973241575288679
+    },
+    {
+      "store": "tentree",
+      "method": "multiview",
+      "n_images": 1200,
+      "n_categories": 7,
+      "category_macro_agreement": 0.6088115634190637
+    },
+    {
+      "store": "tentree",
+      "method": "cape",
+      "n_images": 1200,
+      "n_categories": 7,
+      "category_macro_agreement": 0.6088115634190637
+    },
+    {
+      "store": "tentree",
+      "method": "cape_prior",
+      "n_images": 1200,
+      "n_categories": 7,
+      "category_macro_agreement": 0.6451682633831061
+    }
+  ],
+  "total_image_bytes": 401673085
+}

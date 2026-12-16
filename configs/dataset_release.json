@@ -1,0 +1,21 @@
+{
+  "release_url": "https://github.com/CAiQ0506/fashion-cape-course/releases/tag/data-5000-v1",
+  "total_images": 5000,
+  "raw_image_bytes": 401673085,
+  "bundles": {
+    "dataset": {
+      "filename": "fashion-parsing-dataset-5000.zip",
+      "bytes": 397434948,
+      "sha256": "be10bbc75e9277dae5461e0972ba948a1a1a6ca775d6d1419d23c900131d2146",
+      "file_count": 5028,
+      "url": "https://github.com/CAiQ0506/fashion-cape-course/releases/download/data-5000-v1/fashion-parsing-dataset-5000.zip"
+    },
+    "predictions": {
+      "filename": "fashion-parsing-predictions-1000.zip",
+      "bytes": 101262790,
+      "sha256": "1641795779096fc580da729d363c223081070bf082b33bab05e91e46117dfa54",
+      "file_count": 13709,
+      "url": "https://github.com/CAiQ0506/fashion-cape-course/releases/download/data-5000-v1/fashion-parsing-predictions-1000.zip"
+    }
+  }
+}

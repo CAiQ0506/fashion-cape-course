@@ -1,0 +1,127 @@
+{
+  "input": "examples/example_4.jpg",
+  "working_image_size": [
+    512,
+    768
+  ],
+  "boxes": [
+    {
+      "label": "top",
+      "class_id": 1,
+      "box": [
+        189,
+        200,
+        291,
+        336
+      ],
+      "area": 7515
+    },
+    {
+      "label": "top",
+      "class_id": 1,
+      "box": [
+        305,
+        422,
+        316,
+        438
+      ],
+      "area": 58
+    },
+    {
+      "label": "top",
+      "class_id": 1,
+      "box": [
+        186,
+        437,
+        244,
+        523
+      ],
+      "area": 405
+    },
+    {
+      "label": "top",
+      "class_id": 1,
+      "box": [
+        226,
+        438,
+        359,
+        576
+      ],
+      "area": 10628
+    },
+    {
+      "label": "pants",
+      "class_id": 2,
+      "box": [
+        205,
+        542,
+        331,
+        617
+      ],
+      "area": 5742
+    },
+    {
+      "label": "dress",
+      "class_id": 4,
+      "box": [
+        265,
+        312,
+        289,
+        336
+      ],
+      "area": 316
+    },
+    {
+      "label": "dress",
+      "class_id": 4,
+      "box": [
+        156,
+        356,
+        271,
+        526
+      ],
+      "area": 10699
+    },
+    {
+      "label": "dress",
+      "class_id": 4,
+      "box": [
+        301,
+        379,
+        359,
+        492
+      ],
+      "area": 3075
+    },
+    {
+      "label": "belt",
+      "class_id": 9,
+      "box": [
+        199,
+        327,
+        288,
+        385
+      ],
+      "area": 3787
+    }
+  ],
+  "timing": {
+    "base_ms": 93.65769999931217,
+    "multiview_ms": 93.65769999931217
+  },
+  "category_prior": null,
+  "method": "single",
+  "class_names": [
+    "background",
+    "top",
+    "pants",
+    "skirt",
+    "dress",
+    "hat",
+    "bag",
+    "footwear",
+    "scarf",
+    "belt"
+  ],
+  "box_source": "connected components of garment semantic masks; not Faster R-CNN garment categories"
+}

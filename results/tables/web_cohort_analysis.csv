@@ -1,0 +1,9 @@
+cohort,method,n_images,title_agreement
+additional,segformer,1842,0.6959826275787188
+additional,multiview,1842,0.7068403908794788
+additional,cape,1842,0.7068403908794788
+additional,cape_prior,1842,0.7274701411509229
+original,segformer,2000,0.628
+original,multiview,2000,0.6325
+original,cape,2000,0.6325
+original,cape_prior,2000,0.653
