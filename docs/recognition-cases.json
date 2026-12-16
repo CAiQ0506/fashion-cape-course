@@ -1,0 +1,157 @@
+{
+  "description": "Real Fashionpedia held-out images, human annotation and unchanged saved predictions.",
+  "annotation_source": "data/benchmark/instances_attributes_val2020.json",
+  "class_mapping": "src/benchmark.py:FASHIONPEDIA_TO_COMMON; unsupported main apparel=255 (ignored)",
+  "metric_source": "results/tables/per_image_metrics.csv",
+  "transformations": [
+    "Original RGB resized with the existing image_array(max_side=512), aspect ratio preserved.",
+    "Ground truth decoded by Benchmark.load and resized with nearest-neighbour sampling.",
+    "Saved class-index masks unchanged; no new inference or generative enhancement.",
+    "Shared palette and alpha=0.36, exact class contours; ignored GT regions use gray.",
+    "No cropping, brightness/contrast adjustment or per-case parameter tuning."
+  ],
+  "metric_definition": "Binary foreground IoU, ignore GT=255; not per-class semantic accuracy.",
+  "selection_note": "Two illustrative showcase images plus the pre-existing median/gain/loss selections. Not a random sample or an estimate of mean performance.",
+  "cases": [
+    {
+      "image_id": 11070,
+      "selection": "展示样本：走秀连衣裙",
+      "split": "test",
+      "original_filename": "a92c830ce1c63bd3db9624337ce94c0a.jpg",
+      "original_url": "https://farm2.staticflickr.com/1936/8595353603_9d9d76ced7_o.jpg",
+      "license": {
+        "url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "id": 4,
+        "name": "Attribution-NonCommercial-NoDerivatives License"
+      },
+      "source_path": "data/benchmark/test/a92c830ce1c63bd3db9624337ce94c0a.jpg",
+      "source_sha256": {
+        "photo": "950ad9ca259a05afa0321f9fc3907d97322c8cc5cf2ccccf4dcce342cd7f31af",
+        "single_mask": "97b4951d83b99a24094041382b8f1f3371d7aab5844346f8f79cfcf41a80074d",
+        "cape_mask": "884b3f8e767f4fbcac9f9d32db31f6866b2a05ceb18906d3afd560475fd34c29"
+      },
+      "gt_sha256": "27018e6abaa9fc720820f351383e5cbe602effbf96a9795ec5d4b69ca0368320",
+      "mask_shape": [
+        512,
+        342
+      ],
+      "fg_iou_single_percent": 95.8729118899443,
+      "fg_iou_cape_percent": 96.20183887915937,
+      "delta_pp": 0.32892698921506147,
+      "figure": "docs/images/recognition/case-11070.png",
+      "figure_sha256": "b8d059225df471c5e0204db73ea44abd4b4558080ff22c0b8a221b57364a8f3f"
+    },
+    {
+      "image_id": 10533,
+      "selection": "展示样本：坐姿服装",
+      "split": "test",
+      "original_filename": "cd49344a73f9e61527b4ef120e1ddfd0.jpg",
+      "original_url": "http://farm4.staticflickr.com/3037/2680961359_35c558d8d4_n.jpg",
+      "license": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "id": 0,
+        "name": "Attribution License"
+      },
+      "source_path": "data/benchmark/test/cd49344a73f9e61527b4ef120e1ddfd0.jpg",
+      "source_sha256": {
+        "photo": "158752bbfb21cebf911247d49fe26958f7fe82fd13a0fdca646ca37587a316c8",
+        "single_mask": "8b94393b0dd30a9aec917d9d7a28239d6bc7ba75f9cf9c50bf14f696a87ee589",
+        "cape_mask": "e4db25755e5e452ff8cc96e12042d863fdd555e72a513ecc482751e79fa924a9"
+      },
+      "gt_sha256": "f3d5c900d704a2d597c1ccf40971c9340642cb522c9b13a55eb15cec59725355",
+      "mask_shape": [
+        512,
+        341
+      ],
+      "fg_iou_single_percent": 91.80846991683195,
+      "fg_iou_cape_percent": 92.45927020655196,
+      "delta_pp": 0.6508002897199994,
+      "figure": "docs/images/recognition/case-10533.png",
+      "figure_sha256": "b074bc4c29cd77cb17504e8daea9a0bc31bd4447f9266769e3bad75b2e5a0fc0"
+    },
+    {
+      "image_id": 18374,
+      "selection": "按已记录规则选择：前景IoU变化的中位样本",
+      "split": "test",
+      "original_filename": "8f9f0279df604ce012c8a9d454ab430f.jpg",
+      "original_url": "https://unsplash.com",
+      "license": {
+        "url": "https://unsplash.com/license",
+        "id": 7,
+        "name": "unsplash"
+      },
+      "source_path": "data/benchmark/test/8f9f0279df604ce012c8a9d454ab430f.jpg",
+      "source_sha256": {
+        "photo": "3ec81dcd109c8adfbea7da536f4524ad7645c43d12bf49652cba1ce6312cd174",
+        "single_mask": "97112c3d41f42ea29db1eeb7158f9ddea020476a7608bfbd4ec01ab92ce1d025",
+        "cape_mask": "8e27c53ebb14355b16f909ebe6dea75ede880dc6bf943641fecb22a14c02cfc7"
+      },
+      "gt_sha256": "160e1a3e7b3f8217e1e2b3286567f87ef417ec4a41e91606735b50a29883f852",
+      "mask_shape": [
+        341,
+        512
+      ],
+      "fg_iou_single_percent": 96.26459574625076,
+      "fg_iou_cape_percent": 96.42824180895246,
+      "delta_pp": 0.16364606270170556,
+      "figure": "docs/images/recognition/case-18374.png",
+      "figure_sha256": "1a0f5a40f4e4c2eb699f372dafa4759b5e879a41391f6dab9bc627f29f8e9acd"
+    },
+    {
+      "image_id": 20495,
+      "selection": "按已记录规则选择：前景IoU增益最大的样本",
+      "split": "test",
+      "original_filename": "ee95f14ac534d52c329935bddf2d6e91.jpg",
+      "original_url": "https://unsplash.com",
+      "license": {
+        "url": "https://unsplash.com/license",
+        "id": 7,
+        "name": "unsplash"
+      },
+      "source_path": "data/benchmark/test/ee95f14ac534d52c329935bddf2d6e91.jpg",
+      "source_sha256": {
+        "photo": "168ee33389c804b159e1d06c1f12cb734ec32860b4ba47332fc1eca8a571e069",
+        "single_mask": "04ad4d02cda0b526fa07b72a09f00d9271f9766856e5d58a92cdaead2645277b",
+        "cape_mask": "917428abd6cc66411318ed0e5f0502802c5dd747ac9d4520e44f0adabb1571e1"
+      },
+      "gt_sha256": "1ea6dd652b1c9b635d5e2dce71add70884e05f02708498d6b15056217f0ab759",
+      "mask_shape": [
+        341,
+        512
+      ],
+      "fg_iou_single_percent": 46.95115462381611,
+      "fg_iou_cape_percent": 74.85976542580316,
+      "delta_pp": 27.90861080198705,
+      "figure": "docs/images/recognition/case-20495.png",
+      "figure_sha256": "36d7f71295f778b84a6a5c09faa26134f810440e2aa6c86bc95bd089e2322e4f"
+    },
+    {
+      "image_id": 10727,
+      "selection": "按已记录规则选择：前景IoU退化最大的样本",
+      "split": "test",
+      "original_filename": "cdd27e07ef7ddf8d413bb13936241ac4.jpg",
+      "original_url": "http://farm2.staticflickr.com/1184/944645874_118ed8dfed_m.jpg",
+      "license": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "id": 0,
+        "name": "Attribution License"
+      },
+      "source_path": "data/benchmark/test/cdd27e07ef7ddf8d413bb13936241ac4.jpg",
+      "source_sha256": {
+        "photo": "b0ee1c0db70f0865503a3b689d1f6579af6143ed35517839d2fe30e729a7e107",
+        "single_mask": "ffd8c94efc6cc87eb44b1a7315a6254cc42b9fc4afae55e966814f2f5c91be48",
+        "cape_mask": "a2a2832542ab870cc1ced3653825bcaf479dc658cecd3057812d832c9b3e9fa9"
+      },
+      "gt_sha256": "a28e19abeff2361f146b029f2338a171dcc83a2fbcf8abc043bd2dbb4f9b3270",
+      "mask_shape": [
+        512,
+        342
+      ],
+      "fg_iou_single_percent": 90.32558990305469,
+      "fg_iou_cape_percent": 79.11617043970797,
+      "delta_pp": -11.209419463346727,
+      "figure": "docs/images/recognition/case-10727.png",
+      "figure_sha256": "f2e8ae65c19dd8c47cb0980b2ff1f328209be5d95ac64476069db3e6b26de162"
+    }
+  ]
+}
